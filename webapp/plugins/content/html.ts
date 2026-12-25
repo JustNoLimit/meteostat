@@ -196,10 +196,10 @@ export function fallbackRenderer(projectRoot: string) {
       const rows = read<RawProvider[]>('providers.json')
         .map(
           (p) =>
-            `<tr><td><code>${esc(p.id)}</code></td><td>${p.enumeration === null ? '—' : `<code>Provider.${esc(p.id.toUpperCase())}</code>`}</td><td>${esc(p.name)}</td><td>${capitalize(p.granularity)}</td><td>${p.parameters.map((x) => `<code>${esc(x)}</code>`).join(' ')}</td></tr>`
+            `<tr><td><code>${esc(p.id)}</code></td><td>${p.enumeration === null ? '—' : `<code>Provider.${esc(p.id.toUpperCase())}</code>`}</td><td>${esc(p.name)}</td><td>${capitalize(p.granularity)}</td><td>${capitalize(p.input ?? 'station')}</td><td>${p.parameters.map((x) => `<code>${esc(x)}</code>`).join(' ')}</td></tr>`
         )
         .join('');
-      return `<div class="table-wrapper"><table class="table"><caption>Available data providers</caption><thead><tr><th>ID</th><th>Enumeration</th><th>Name</th><th>Granularity</th><th>Parameters</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+      return `<div class="table-wrapper"><table class="table"><caption>Available data providers</caption><thead><tr><th>ID</th><th>Enumeration</th><th>Name</th><th>Granularity</th><th>Input</th><th>Parameters</th></tr></thead><tbody>${rows}</tbody></table></div>`;
     }
     return '';
   };

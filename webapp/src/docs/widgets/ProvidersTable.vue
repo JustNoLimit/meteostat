@@ -23,6 +23,11 @@
           {{ capitalize(g) }}
         </option>
       </select>
+      <select v-model="input" class="data-select" aria-label="Filter by input">
+        <option value="all">All inputs</option>
+        <option value="station">Station</option>
+        <option value="point">Point</option>
+      </select>
       <select v-model="parameter" class="data-select" aria-label="Filter by parameter">
         <option value="all">All parameters</option>
         <option v-for="p in allParameters" :key="p.value" :value="p.value">
@@ -40,6 +45,7 @@
             <th>Enumeration</th>
             <th>Name</th>
             <th>Granularity</th>
+            <th>Input</th>
             <th>Parameters</th>
           </tr>
         </thead>
@@ -59,6 +65,9 @@
               <span class="pill">{{ capitalize(p.granularity) }}</span>
             </td>
             <td>
+              <span class="pill">{{ capitalize(p.input ?? 'station') }}</span>
+            </td>
+            <td>
               <span class="param-list">
                 <code
                   v-for="id in p.parameters"
@@ -71,7 +80,7 @@
             </td>
           </tr>
           <tr v-if="!filtered.length">
-            <td colspan="5" class="data-empty">No providers match your filters.</td>
+            <td colspan="6" class="data-empty">No providers match your filters.</td>
           </tr>
         </tbody>
       </table>
@@ -97,12 +106,14 @@ const allParameters = [...new Set(providers.flatMap((p) => p.parameters))].map((
 const search = useQueryState('q', '');
 const granularity = useQueryState('g', 'all');
 const parameter = useQueryState('p', 'all');
+const input = useQueryState('i', 'all');
 
 const filtered = computed(() => {
   const s = search.value.trim().toLowerCase();
   return providers.filter((p) => {
     if (granularity.value !== 'all' && p.granularity !== granularity.value) return false;
     if (parameter.value !== 'all' && !p.parameters.includes(parameter.value)) return false;
+    if (input.value !== 'all' && (p.input ?? 'station') !== input.value) return false;
     return !s || p.name.toLowerCase().includes(s) || p.id.toLowerCase().includes(s);
   });
 });

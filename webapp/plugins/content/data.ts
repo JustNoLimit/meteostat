@@ -16,6 +16,7 @@ export interface RawProvider {
   id: string;
   name: string;
   granularity: string;
+  input?: 'station' | 'point';
   parameters: string[];
   enumeration?: string | null;
 }

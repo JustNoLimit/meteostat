@@ -3,6 +3,7 @@
     "id": "hourly",
     "name": "Meteostat Hourly",
     "granularity": "hourly",
+    "input": "station",
     "parameters": [
       "temp",
       "rhum",
@@ -21,6 +22,7 @@
     "id": "daily",
     "name": "Meteostat Daily",
     "granularity": "daily",
+    "input": "station",
     "parameters": [
       "temp",
       "tmin",
@@ -39,6 +41,7 @@
     "id": "daily_derived",
     "name": "Meteostat Daily Derived",
     "granularity": "daily",
+    "input": "station",
     "parameters": [
       "temp",
       "tmin",
@@ -57,6 +60,7 @@
     "id": "monthly",
     "name": "Meteostat Monthly",
     "granularity": "monthly",
+    "input": "station",
     "parameters": [
       "temp",
       "tmin",
@@ -70,6 +74,7 @@
     "id": "monthly_derived",
     "name": "Meteostat Monthly Derived",
     "granularity": "monthly",
+    "input": "station",
     "parameters": [
       "temp",
       "tmin",
@@ -83,6 +88,7 @@
     "id": "dwd_hourly",
     "name": "DWD Hourly",
     "granularity": "hourly",
+    "input": "station",
     "parameters": [
       "temp",
       "rhum",
@@ -99,6 +105,7 @@
     "id": "dwd_poi",
     "name": "DWD POI",
     "granularity": "hourly",
+    "input": "station",
     "parameters": [
       "cldc",
       "temp",
@@ -118,6 +125,7 @@
     "id": "dwd_mosmix",
     "name": "DWD MOSMIX",
     "granularity": "hourly",
+    "input": "station",
     "parameters": [
       "temp",
       "rhum",
@@ -135,6 +143,7 @@
     "id": "dwd_daily",
     "name": "DWD Daily",
     "granularity": "daily",
+    "input": "station",
     "parameters": [
       "temp",
       "tmin",
@@ -153,6 +162,7 @@
     "id": "dwd_monthly",
     "name": "DWD Monthly",
     "granularity": "monthly",
+    "input": "station",
     "parameters": [
       "temp",
       "tmin",
@@ -164,6 +174,7 @@
     "id": "eccc_hourly",
     "name": "ECCC Hourly",
     "granularity": "hourly",
+    "input": "station",
     "parameters": [
       "temp",
       "rhum",
@@ -177,6 +188,7 @@
     "id": "eccc_daily",
     "name": "ECCC Daily",
     "granularity": "daily",
+    "input": "station",
     "parameters": [
       "temp",
       "tmin",
@@ -191,6 +203,7 @@
     "id": "eccc_monthly",
     "name": "ECCC Monthly",
     "granularity": "monthly",
+    "input": "station",
     "parameters": [
       "temp",
       "tmin",
@@ -204,6 +217,7 @@
     "id": "isd_lite",
     "name": "NOAA ISD Lite",
     "granularity": "hourly",
+    "input": "station",
     "parameters": [
       "temp",
       "rhum",
@@ -219,6 +233,7 @@
     "id": "ghcnd",
     "name": "NOAA GHCN-Daily",
     "granularity": "daily",
+    "input": "station",
     "parameters": [
       "temp",
       "tmin",
@@ -236,6 +251,7 @@
     "id": "ghcnh",
     "name": "NOAA GHCN-Hourly",
     "granularity": "hourly",
+    "input": "station",
     "parameters": [
       "temp",
       "dwpt",
@@ -253,6 +269,7 @@
     "id": "climat",
     "name": "DWD CLIMAT",
     "granularity": "monthly",
+    "input": "station",
     "parameters": [
       "temp",
       "tmin",
@@ -268,6 +285,7 @@
     "id": "metar",
     "name": "METAR",
     "granularity": "hourly",
+    "input": "station",
     "parameters": [
       "temp",
       "rhum",
@@ -281,6 +299,7 @@
     "id": "metno_forecast",
     "name": "MET Norway Forecast",
     "granularity": "hourly",
+    "input": "point",
     "parameters": [
       "temp",
       "rhum",
@@ -297,6 +316,7 @@
     "id": "gsa_hourly",
     "name": "GeoSphere Austria Hourly",
     "granularity": "hourly",
+    "input": "station",
     "parameters": [
       "temp",
       "prcp",
@@ -311,6 +331,7 @@
     "id": "gsa_synop",
     "name": "GeoSphere Austria SYNOP",
     "granularity": "hourly",
+    "input": "station",
     "parameters": [
       "temp",
       "pres",
@@ -324,6 +345,7 @@
     "id": "gsa_daily",
     "name": "GeoSphere Austria Daily",
     "granularity": "daily",
+    "input": "station",
     "parameters": [
       "temp",
       "tmin",
@@ -339,6 +361,7 @@
     "id": "gsa_monthly",
     "name": "GeoSphere Austria Monthly",
     "granularity": "monthly",
+    "input": "station",
     "parameters": [
       "temp",
       "tmin",
@@ -352,6 +375,7 @@
     "id": "era5",
     "name": "ERA5-Land",
     "granularity": "hourly",
+    "input": "point",
     "parameters": [
       "temp",
       "dwpt",
@@ -367,6 +391,7 @@
     "id": "reanalysis",
     "name": "ERA5-Land (Bias-Corrected)",
     "granularity": "hourly",
+    "input": "point",
     "parameters": [
       "temp",
       "rhum",
