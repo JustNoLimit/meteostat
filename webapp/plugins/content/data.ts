@@ -20,6 +20,17 @@ export interface RawProvider {
   enumeration?: string | null;
 }
 
+/**
+ * Providers that accept a geographical point directly. Mirrors the
+ * `requires=["latitude", "longitude"]` specs in
+ * `python/meteostat/providers/index.py`; every other provider needs a
+ * station. Kept here instead of in the generated `providers.json` so the
+ * metadata sync cannot overwrite it.
+ */
+export const POINT_PROVIDER_IDS = new Set(['metno_forecast', 'era5', 'reanalysis']);
+
+export const providerInput = (id: string): 'station' | 'point' => (POINT_PROVIDER_IDS.has(id) ? 'point' : 'station');
+
 export interface ParameterRow {
   id: string;
   name: string;
